@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "libdrm",
+        "License": "MIT",
+        "License File": "LICENSE",
+        "Version Number": "ad78bb591d02162d3b90890aa4d0a238b2a37cde",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromiumos/third_party/libdrm.git@ad78bb591d02162d3b90890aa4d0a238b2a37cde",
+        "Description": "第三方软件libdrm，Linux DRM用户空间库"
+    }
+]
